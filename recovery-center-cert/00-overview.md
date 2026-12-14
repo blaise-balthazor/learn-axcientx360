@@ -1,7 +1,7 @@
 
 # What is recovery center?
 
-A stand-alone application that allows you to recover data directly from Axcient cloud or a private cloud.
+A stand-alone application that allows you to recover data directly from Axcient cloud or a private cloud. Metadata is retrieved from the cloud. It is used to build a locally attached block storage device within the protected systems disk volumes and data. If it's not available, reading over the WAN will occur.
 
 ## Advantages of recovery center
 
